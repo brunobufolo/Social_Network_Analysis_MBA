@@ -44,9 +44,26 @@ O objetivo é explorar **teoria de grafos, métricas de centralidade e algoritmo
 ├── data/
 │ └── karate.csv # Dataset Karate Club
 │
+├── pictures/ # Imagens dos grafos gerados
+│ ├── Script_1/
+│ │ ├── grafo_basico_vertices_arestas_script1.png
+│ │ ├── grafo_basico_vertices_arestas_categorizado_script1.png
+│ │ └── grafo_basico_vertices_arestas_peso_degree_script1.png
+│ │
+│ ├── Script_2/
+│ │ ├── grafo_karate_inicial_script2.png
+│ │ ├── grafo_karate_edgebetweenness_raw_script2.png
+│ │ ├── grafo_karate_edgebetweenness_comunidades_script2.png
+│ │ ├── grafo_karate_fastgreedy_comunidades_script2.png
+│ │ └── grafo_karate_walktrap_comunidades_script2.png
+│ │
+│ └── Script_3/
+│ └── grafo_karate_inicial_script3.png
+│
 ├── 1_SNA_conhecendo_codigos_Python.py # Grafos básicos + métricas
-├── 2_SNA_exemplo_comunidades_base_Karate.py # Algoritmos de comunidade
+├── 2_SNA_exemplo_comunidades_base_Karate.py # Algoritmos de comunidades
 ├── 3_SNA_exemplo_comunidades_base_karate.py # Métricas por comunidade
+├── materiais/ # PDFs das aulas
 │
 └── README.md
 

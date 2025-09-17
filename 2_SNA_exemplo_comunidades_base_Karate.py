@@ -32,20 +32,22 @@ rede_karate = Graph.DataFrame(karate, directed=False)
 
 
 # In[4]: plotando o grafo 
-plot(rede_karate, bbox = (300, 300), vertex_label=["0","1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33"])
-
+g1 = plot(rede_karate, bbox = (300, 300), vertex_label=["0","1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33"])
+g1.save("grafo_karate_inicial_script2.png")
 
 # In[5]: Explorando Comunidades: método cluster edge betweenness
     
 #executa e define as comunidades
 comunidade_ceb = rede_karate.community_edge_betweenness()
-plot(comunidade_ceb)
+g2 = plot(comunidade_ceb)
+g2.save("grafo_karate_edgebetweenness_raw_script2.png")
 
 #grafo marcando comunidades
 comunidade=comunidade_ceb.as_clustering()
 visual_style = dict()
 visual_style["bbox"] = (300, 300)
-igraph.plot(comunidade, mark_groups = True, **visual_style, vertex_label=["0","1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33"])
+g3 = igraph.plot(comunidade, mark_groups = True, **visual_style, vertex_label=["0","1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33"])
+g3.save("grafo_karate_edgebetweenness_comunidades_script2.png")
 
 #observando a modularidade pelo método Cluster edge betweenness
 comunidade.modularity
@@ -56,7 +58,8 @@ comunidade_fg = rede_karate.community_fastgreedy()
 comunidade1=comunidade_fg.as_clustering()
 visual_style = dict()
 visual_style["bbox"] = (300, 300)
-igraph.plot(comunidade1, mark_groups = True, **visual_style, vertex_label=["0","1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33"])
+g4 = igraph.plot(comunidade1, mark_groups = True, **visual_style, vertex_label=["0","1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33"])
+g4.save("grafo_karate_fastgreedy_comunidades_script2.png")
 
 #observando a modularidade Comunidade fast greedy
 comunidade1.modularity
@@ -67,7 +70,8 @@ comunidade_wtrap = rede_karate.community_walktrap(weights=None, steps = 4)
 comunidade2=comunidade_wtrap.as_clustering()
 visual_style = dict()
 visual_style["bbox"] = (300, 300)
-igraph.plot(comunidade2, mark_groups = True, **visual_style, vertex_label=["0","1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33"])
+g5 = igraph.plot(comunidade2, mark_groups = True, **visual_style, vertex_label=["0","1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33"])
+g5.save("grafo_karate_walktrap_comunidades_script2.png")
 
 #observando a modularidade Comunidade walktrap
 comunidade2.modularity

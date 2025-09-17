@@ -32,8 +32,8 @@ rede_karate = Graph.DataFrame(karate, directed=False)
 
 
 # In[4]: plotando o grafo 
-plot(rede_karate, bbox = (300, 300), vertex_label=["0","1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33"])
-
+g1 = plot(rede_karate, bbox = (300, 300), vertex_label=["0","1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33"])
+g1.save("grafo_karate_inicial_script3.png")
 
 # In[5]: Avaliando a modularidade de cada método e a quantidade de comunidades geradas:
 # Lista de métodos de detecção de comunidade

@@ -37,8 +37,8 @@ g.es['weight']=[1,1,1,1,1]
 
 
 # In[4]: Plotando o grafo:
-plot(g)
-
+g1 = plot(g)
+g1.save("grafo_basico_vertices_arestas_script1.png")
 
 # In[5]: Sofisticando o grafo utilizando funções para melhorar a visualização:
 
@@ -50,8 +50,8 @@ visual_style["vertex_size"] = 20
 visual_style["vertex_label"] = ["A", "B", "C", "D", "E"]
 visual_style["edge_width"] = g.es['weight']
 visual_style["bbox"] = (200, 200)
-plot(g, **visual_style)
-
+g2 = plot(g, **visual_style)
+g2.save("grafo_basico_vertices_arestas_categoizado_script1.png")
 
 # In[6]: Extraindo metricas da rede (geral):
 
@@ -108,8 +108,8 @@ g.articulation_points()
 deg = g.degree()
 deg = [i * 10 for i in deg]
 deg
-plot(g, vertex_size=deg,  vertex_color=['red'], vertex_label=["A", "B", "C", "D", "E"],  edge_width=[ 4], edge_color=['grey'], bbox = (200, 200))
-
+g3 = plot(g, vertex_size=deg,  vertex_color=['red'], vertex_label=["A", "B", "C", "D", "E"],  edge_width=[ 4], edge_color=['grey'], bbox = (200, 200))
+g3.save("grafo_basico_vertices_arestas_peso_degree_script1.png")
 
 # In[19]: Como podemor ver as tabelas com essas medidas?
 # Você tem que armazenar as medidas como atributos armazenando todas as medidas 
